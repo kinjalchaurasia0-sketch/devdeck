@@ -1,0 +1,224 @@
+/* Color Palette & Design Variables */
+:root {
+  --bg-dark: #121212;
+  --bg-surface: #1e1e1e;
+  --bg-card: #282828;
+  --html-color: #e44d26;
+  --css-color: #264de4;
+  --practice-color: #34a853;
+  --text-main: #ffffff;
+  --text-muted: #b0b0b0;
+  --border-color: #333333;
+}
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth; /* Smooth anchor jumps without JS */
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* Sticky Header & Navigation */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-btn {
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  color: white;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+  display: inline-block;
+}
+
+.html-btn { background-color: var(--html-color); }
+.css-btn { background-color: var(--css-color); }
+.practice-btn { background-color: var(--practice-color); }
+
+.nav-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* Main Container */
+.hub-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Learning Compartment Cards */
+.learning-compartment {
+  background-color: var(--bg-surface);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+}
+
+.compartment-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.html-compartment .compartment-header h1 { color: var(--html-color); }
+.css-compartment .compartment-header h1 { color: var(--css-color); }
+.practice-compartment .compartment-header h1 { color: var(--practice-color); }
+
+.concept-block {
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.concept-block h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Specification Tables */
+.spec-table-wrapper {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.spec-table th, .spec-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border: 1px solid var(--border-color);
+}
+
+.spec-table th {
+  background-color: #1a1a1a;
+  color: #00ff66;
+}
+
+code {
+  font-family: monospace;
+  background-color: #111;
+  color: #00ff66;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.code-example-block pre {
+  background-color: #111;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-top: 1rem;
+  color: #00ff66;
+  font-family: monospace;
+}
+
+/* Pure CSS Accordion Styling (<details> & <summary>) */
+.accordion-item {
+  background-color: #1a1a1a;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+}
+
+.accordion-item summary {
+  font-weight: bold;
+  color: var(--practice-color);
+}
+
+.accordion-content {
+  margin-top: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Pure HTML Sandbox Form */
+.sandbox-form {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.sandbox-input {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: #111;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.sandbox-input:focus {
+  border-color: var(--practice-color);
+}
+
+.sandbox-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--practice-color);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.sandbox-btn:hover {
+  transform: translateY(-2px);
+}
+
+.main-footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+  .main-header { flex-direction: column; gap: 1rem; }
+  .sandbox-form { flex-direction: column; }
+}

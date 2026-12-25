@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevDeck | Pure HTML & CSS Reference Hub</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="main-header">
+    <div class="logo">
+      <span>⚙️</span> DevDeck Hub 🚀
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#html-reference" class="nav-btn html-btn">1. HTML Reference</a></li>
+        <li><a href="#css-reference" class="nav-btn css-btn">2. CSS Reference</a></li>
+        <li><a href="#practice-area" class="nav-btn practice-btn">3. Practice Area ⚡</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="hub-container">
+
+    <!-- =======================================================
+         PART 1: HTML LEARNING MATERIAL & SPECIFICATIONS
+         ======================================================= -->
+    <section id="html-reference" class="learning-compartment html-compartment">
+      <div class="compartment-header">
+        <h1>Part 1: Complete HTML Reference & Specifications</h1>
+        <p>Comprehensive guide to HTML tags, document setup, forms, lists, and tables.</p>
+      </div>
+
+      <!-- Module 1.1: Setup & Metadata -->
+      <article class="concept-block">
+        <h2>1.1 Document Setup, Metadata & Charsets</h2>
+        <p>Every HTML document starts with declarations and metadata inside the <code>&lt;head&gt;</code> tag.</p>
+        <div class="spec-table-wrapper">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Tag / Attribute</th><th>Type</th><th>Purpose & Specification</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Declaration</td><td>Tells the browser to render using modern HTML5 standards.</td></tr>
+              <tr><td><code>&lt;html lang="en"&gt;</code></td><td>Root Element</td><td>Wraps all content and sets language for screen readers.</td></tr>
+              <tr><td><code>&lt;meta charset="UTF-8"&gt;</code></td><td>Metadata</td><td>Ensures UTF-8 encoding so text, symbols, and emojis render correctly.</td></tr>
+              <tr><td><code>&lt;meta name="viewport" ...&gt;</code></td><td>Metadata</td><td>Forces mobile devices to scale the web page at 100% screen width[cite: 2, 4].</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- Module 1.2: Semantics -->
+      <article class="concept-block">
+        <h2>1.2 Semantic Layout Elements</h2>
+        <p>Semantic tags describe the purpose of content instead of using generic <code>&lt;div&gt;</code> elements everywhere[cite: 2, 4].</p>
+        <div class="spec-table-wrapper">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Tag</th><th>Display Type</th><th>Best Usage Scenario</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>&lt;header&gt;</code></td><td>Block</td><td>Top header, branding, or main navigation bar[cite: 2, 4].</td></tr>
+              <tr><td><code>&lt;nav&gt;</code></td><td>Block</td><td>Encloses primary menu navigation links[cite: 2, 4].</td></tr>
+              <tr><td><code>&lt;main&gt;</code></td><td>Block</td><td>Wraps unique main page content (one per document)[cite: 2, 4].</td></tr>
+              <tr><td><code>&lt;section&gt;</code></td><td>Block</td><td>Groups related content into logical thematic chapters[cite: 2, 4].</td></tr>
+              <tr><td><code>&lt;footer&gt;</code></td><td>Block</td><td>Bottom area holding copyright notices and secondary metadata[cite: 2, 4].</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- Module 1.3: Tables & Forms -->
+      <article class="concept-block">
+        <h2>1.3 Forms, Tables & Inputs (Pure HTML Interactivity)</h2>
+        <p>HTML forms allow sending search queries directly to search engines without JavaScript.</p>
+        <div class="code-example-block">
+          <pre><code>&lt;!-- Pure HTML Search Form (No JavaScript Needed) --&gt;
+&lt;form action="https://www.google.com/search" method="GET" target="_blank"&gt;
+  &lt;input type="text" name="q" placeholder="Search Google..." required&gt;
+  &lt;button type="submit"&gt;Search&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        </div>
+      </article>
+    </section>
+
+    <!-- =======================================================
+         PART 2: CSS LEARNING MATERIAL & SPECIFICATIONS
+         ======================================================= -->
+    <section id="css-reference" class="learning-compartment css-compartment">
+      <div class="compartment-header">
+        <h1>Part 2: Complete CSS Reference & Specifications</h1>
+        <p>Comprehensive guide to layout engines, box model rules, custom variables, and responsive design.</p>
+      </div>
+
+      <!-- Module 2.1: Variables & Box Model -->
+      <article class="concept-block">
+        <h2>2.1 CSS Variables & Box Model Sizing</h2>
+        <p>Declare global design tokens using <code>:root</code> variables and control box dimensions using <code>box-sizing: border-box</code>.</p>
+        <div class="spec-table-wrapper">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Property / Rule</th><th>Usage & Behavior Specification</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>:root { --accent: #4285f4; }</code></td><td>Global CSS variable definition accessible via <code>var(--accent)</code>.</td></tr>
+              <tr><td><code>box-sizing: border-box;</code></td><td>Forces padding and borders to stay inside set width dimensions.</td></tr>
+              <tr><td><code>padding</code> vs <code>margin</code></td><td><strong>Padding</strong> is interior space inside the border; <strong>Margin</strong> is exterior spacing.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- Module 2.2: Flexbox vs. Grid -->
+      <article class="concept-block">
+        <h2>2.2 Layout Engines: Flexbox (1D) vs. CSS Grid (2D)</h2>
+        <div class="spec-table-wrapper">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Engine</th><th>Core Properties</th><th>Best Usage</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Flexbox</strong> (<code>display: flex</code>)</td><td><code>justify-content</code>, <code>align-items</code>, <code>gap</code></td><td>Aligning items in a single row or column.</td></tr>
+              <tr><td><strong>CSS Grid</strong> (<code>display: grid</code>)</td><td><code>grid-template-columns</code>, <code>repeat(3, 1fr)</code></td><td>2D multi-column layouts like card galleries.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <!-- =======================================================
+         PART 3: PRACTICE & INTERACTIVE PLAYGROUND (NO JS)
+         ======================================================= -->
+    <section id="practice-area" class="learning-compartment practice-compartment">
+      <div class="compartment-header">
+        <h1>Part 3: Interactive Practice & Pure CSS Sandbox ⚡</h1>
+        <p>Test your knowledge using CSS-only interactive widgets and pure HTML live components!</p>
+      </div>
+
+      <!-- CSS-Only Interactive Accordion Demo -->
+      <article class="concept-block">
+        <h2>3.1 CSS-Only Expandable Accordion (Using &lt;details&gt; & &lt;summary&gt;)</h2>
+        <p>Click the questions below to reveal the answers—powered purely by semantic HTML tags[cite: 2]:</p>
+        
+        <details class="accordion-item">
+          <summary>What is the difference between Block and Inline elements?</summary>
+          <p class="accordion-content">Block elements (like <code>&lt;div&gt;</code> and <code>&lt;p&gt;</code>) take up 100% of the screen width and start on a new line[cite: 2]. Inline elements (like <code>&lt;span&gt;</code> and <code>&lt;a&gt;</code>) only take up as much space as their content[cite: 2].</p>
+        </details>
+
+        <details class="accordion-item">
+          <summary>How do forms work without JavaScript?</summary>
+          <p class="accordion-content">By specifying an <code>action="URL"</code> and <code>method="GET"</code> on a <code>&lt;form&gt;</code>, pressing submit directs the browser directly to that URL with query parameters[cite: 2].</p>
+        </details>
+      </article>
+
+      <!-- Pure HTML Live Search Sandbox -->
+      <article class="concept-block">
+        <h2>3.2 Live Search Sandbox</h2>
+        <p>Test sending live queries using pure HTML[cite: 2]:</p>
+        <form action="https://www.google.com/search" method="GET" target="_blank" class="sandbox-form">
+          <input type="text" name="q" class="sandbox-input" placeholder="Type a search query and press Enter..." required>
+          <button type="submit" class="sandbox-btn">Search Google 🚀</button>
+        </form>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <p>&copy; 2026 DevDeck Hub | Built with Pure HTML & CSS</p>
+  </footer>
+
+</body>
+</html>

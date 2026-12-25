@@ -45,7 +45,7 @@ The objective of DevDeck is to create a centralized learning space where beginne
 
 1. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   https://github.com/kinjalchaurasia0-sketch/devdeck.git
    ```
 2. Open the project folder.
 3. Open `index.html` in your browser.
